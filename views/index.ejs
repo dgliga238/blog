@@ -6,6 +6,20 @@
     <title>Blog</title>
 </head>
 <body>
+
+    <h1>All posts:</h1>
+    <% for ( post of posts){ %>
+        <h3><%= post.title %></h3>
+        <% } %>
+
+    <h1>Add a post</h1>
+    <form action="/submit" method="POST">
+  <label for="fname">Title:</label><br>
+  <input type="text" id="title" name="title" value="Travel Experience"><br>
+  <label for="lname">The text:</label><br>
+  <input type="text" id="post" name="post" value="Desscribe the experience"><br><br>
+  <input type="submit" value="Submit">
+</form> 
     
 </body>
 </html>
