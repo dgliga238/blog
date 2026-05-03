@@ -1,0 +1,24 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "Create a blog",
+  "homepage": "https://github.com/dgliga238/blog#readme",
+  "bugs": {
+    "url": "https://github.com/dgliga238/blog/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dgliga238/blog.git"
+  },
+  "license": "ISC",
+  "author": "Dana G",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^5.0.2",
+    "express": "^5.2.1"
+  }
+}
