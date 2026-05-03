@@ -13,17 +13,24 @@ app.get('/', (req, res) => {
 
 app.post('/submit', (req,res) => {
 
-    let title = req.body.title;
-    let content = req.body.post;
+    let title2 = req.body.title1;
+    let content2 = req.body.post1;
 
-    posts.push({
-        title: title,
-        post: content,
-    })
+    let newPost = {
+        id: posts.length + 1,
+        title3: title2,
+        post3: content2, 
+    }
+    posts.push(newPost);
 
-    res.render("index.ejs",{
-        posts: posts ,
-    });
+    res.redirect("/");
+});
+
+app.get("/post/:id", (req, res) => {
+    const postId = Number(req.params.id);
+    const foundPost = posts.find(p => p.id === postId);
+
+    res.render('newPost.ejs', {post:foundPost});
 });
 
 app.put('/modify', (req, res) => {
@@ -39,6 +46,7 @@ app.listen(3000, () => {
 })
 
 const posts =[{
-    title: "First time in Rome",
-    post: "dsfjkdsdhfnjkshfjkdhfkj"
+    id: 1,
+    title3: "First time in Rome",
+    post3: "dsfjkdsdhfnjkshfjkdhfkj"
 }]
