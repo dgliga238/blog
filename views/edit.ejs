@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit</title>
+</head>
+<body>
+    <h1>Edit the post</h1>
+    <form action="/edit/<%= post.id %>" method="POST">
+  <label for="fname">Title:</label><br>
+  <input type="text" id="title" name="title1" value="<%= post.title3 %>"><br>
+  <label for="lname">The text:</label><br>
+  <input type="text" id="post" name="post1" value="<%= post.post3 %>"><br><br>
+  <input type="submit" value="Save">
+  </form>
+</body>
+</html>

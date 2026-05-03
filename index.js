@@ -33,6 +33,33 @@ app.get("/post/:id", (req, res) => {
     res.render('newPost.ejs', {post:foundPost});
 });
 
+app.get("/edit/:id", (req,res) => {
+    const postId = Number(req.params.id);
+    const foundPost = posts.find(p => p.id === postId);
+
+    res.render('edit.ejs', {post:foundPost});
+});
+
+app.post("/edit/:id", (req, res) => {
+    const postId = Number(req.params.id);
+    const post = posts.find(p => p.id === postId);
+
+    post.title3 = req.body.title1;
+    post.post3 = req.body.post1;
+
+    res.redirect ("/");
+});
+
+app.post("/delete/:id", (req, res) => {
+    const postId = Number(req.params.id);
+    const post = posts.find(p => p.id === postId);
+
+    post.title3 = "";
+    post.post3 = "";
+
+    res.redirect ("/");
+});
+
 app.put('/modify', (req, res) => {
     res.send("Change something");
 });

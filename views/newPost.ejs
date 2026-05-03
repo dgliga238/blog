@@ -11,5 +11,11 @@
         <p><%= post.post3 %></p>
         <% } %>
 
+        <a href="/edit/<%= post.id %>">Edit the post</a>
+
+        <form action="/edit/<%= post.id %>" method="POST">
+             <button type="submit">Delete</button>
+        </form>
+
 </body>
 </html>
